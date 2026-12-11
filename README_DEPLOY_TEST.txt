@@ -1,19 +1,17 @@
-PRO DETAILERS — Google Reviews Worker TEST
+PRO DETAILERS V4.32 — ISOLATED TEST PACKAGE
 
-This is a TEST deployment package. It is not the production site.
+This package has NOT been deployed to the production website.
 
-1. Put this folder in a separate TEST GitHub repository.
-2. Connect that repository to a NEW Cloudflare Worker.
-3. Configure the Worker secret:
-   GOOGLE_PLACES_API_KEY = your existing Google Places API key
-4. Deploy.
-5. Open the Worker URL and test the Google Customer Reviews section.
+Test only in a separate GitHub repository and a NEW Cloudflare Worker / isolated test environment. Do not select or modify the existing production Worker or its custom domains.
 
-Important:
-- The API key is intentionally NOT included in this package.
-- The old google-reviews.js and google-reviews-config.js files were removed.
-- The old bike/ambient MP3 was removed.
-- The supplied Vastness — Andrew Ev MP3 is used as the homepage audio at 40% volume.
-- Do not connect this test repository to the production worker until the test is confirmed.
+If testing the Google Reviews API route, configure the Worker secret GOOGLE_PLACES_API_KEY in the isolated test Worker. The key is intentionally not included in this package. Never paste the key into chat or commit it to GitHub.
 
-V4 update: added /service-pricing/ and /booking/; standardized site navigation across HTML pages; added product/warranty disclaimer.
+After test deployment, verify at minimum:
+- Homepage design and PRO DETAILERS logo
+- Choice of Pro People audio player (manual play only)
+- PPF pricing page: one section per brand and Sguard 7 Year warranty
+- /privacy/ and /terms/ routes and redirects
+- Sitemap and canonical host
+- Google Reviews API response
+
+Do not connect this test package to production domains until all checks pass and the production deployment plan is separately reviewed.

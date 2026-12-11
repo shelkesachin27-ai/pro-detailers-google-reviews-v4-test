@@ -1,2 +1,5 @@
 /assets/social-share-v424.jpg
   Cache-Control: public, max-age=3600, must-revalidate
+
+/*
+  X-Robots-Tag: noindex, nofollow, noarchive

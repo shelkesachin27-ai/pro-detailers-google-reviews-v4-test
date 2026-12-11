@@ -7,6 +7,8 @@
 const PLACE_ID = "ChIJ4VgWWKqDzzsRugUdWzycYPE";
 const REVIEW_CACHE_TTL = 6 * 60 * 60; // 6 hours
 const ALLOWED_ORIGINS = new Set([
+  "https://pro-detailers-v4-32-test.shelkesachin27.workers.dev",
+  "https://pro-detailers-v4-32-preview.shelkesachin27.workers.dev",
   "https://prodetailers.in",
   "https://www.prodetailers.in"
 ]);
@@ -56,6 +58,13 @@ export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const origin = request.headers.get("Origin") || "";
+
+    // Keep one canonical public hostname. Preview workers are unaffected.
+    if (url.hostname === "www.prodetailers.in") {
+      url.hostname = "prodetailers.in";
+      url.protocol = "https:";
+      return Response.redirect(url.toString(), 301);
+    }
 
     if (url.pathname === "/api/google-reviews") {
       if (request.method === "OPTIONS") {

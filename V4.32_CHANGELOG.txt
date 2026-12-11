@@ -1,0 +1,23 @@
+PRO DETAILERS WEBSITE — V4.32 FINAL REVIEW BUILD
+
+Changes in this review package:
+- Consolidated duplicated PPF brand pricing sections into one section per brand.
+- Sguard PPF appears once; Clear PPF warranty options are 5 Year, 7 Year and 10 Year.
+- Orafol pricing lists Oraguard GF 2715 (200 Micron) 7 Year at ₹75,000 and Oraguard MF 2715 7 Year at ₹86,000, plus retained 10 Year Clear, Matte and Black entries.
+- Retained the supplied Choice of Pro People homepage audio player; playback requires visitor interaction.
+- Kept homepage layout and existing logo assets unchanged.
+- Retained privacy/terms directory pages, sitemap, redirects and existing Google Reviews Worker source/configuration for TEST review.
+
+Deployment status: NOT DEPLOYED. This package is for review and isolated testing only.
+Do not attach production domains or replace the live Google Reviews Worker during testing.
+
+
+REVIEW UPDATE — 2026-12-11
+- Reordered existing detailed PPF brand sections according to the requested brand priority where present.
+- Kept the additional brand model/pricing list as a single unranked brand list; no Premium/International split. Reordered entries to the requested sequence.
+- Orafol 5-year rows removed; 10-year clear model label updated to ORAGUARD PPF2815GF (200 micron) and its existing 10-year price retained. Ultra Nano Shield T118 listing added using previously supplied price and published model details.
+- Replaced expired October/November/December monthly homepage offers with January/February 2027 non-PPF service offers and promo codes PROJAN27 / PROFEB27.
+- Brand anthem player now attempts autoplay at 50% volume; browser autoplay restrictions may prevent audible autoplay, with native controls retained.
+- Not deployed.
+
+PPF pricing update: Roddim consolidated under Roddim from BASF; standalone Roddim removed; Knight Skin USA renamed Knight Skin; Ultra Nano Shield official models and approved pricing tiers added.
